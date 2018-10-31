@@ -55,3 +55,8 @@ cd /etc/sysconfig/network-scripts
 >若要r-x属性则4+1=5。   
 
 `chmod 700 /home/test #赋予用户读写执行的权限`  
+
+### 11.修改默认mirror
+`mv /etc/yum.repos.d/CentOS-Base.repo /etc/yum.repos.d/CentOS-Base.repo.backup #备份`  
+`wget -O /etc/yum.repos.d/CentOS-Base.repo http://mirrors.aliyun.com/repo/Centos-7.repo #下载阿里云配置`  
+`yum makecache #生成缓存`  
