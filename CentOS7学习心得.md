@@ -33,6 +33,25 @@ cd /etc/sysconfig/network-scripts
 `systemctl enable iptables #开机自动启动iptables规则`  
 `systemctl disable iptables #开机禁止启动iptables规则`  
 
+### 6.netstat命令
+`netstat -lnp #查看所有端口占用情况`  
+`netstat -lnp|grep 88 #查看88端口占用情况`  
 
+### 7.ps命令
+`ps 1777 #查看pid=1777的进程`  
 
+### 8.kill命令
+`kill -9 1777 #终止进程1777`  
 
+### 9.top命令
+`top #查看实时进程信息包括内存占用等`   
+
+### 10.chmod命令
+> 语法为：chmod abc file   
+>其中a,b,c各为一个数字，分别表示User、Group、及Other的权限。   
+>r=4，w=2，x=1   
+>若要rwx属性则4+2+1=7；   
+>若要rw-属性则4+2=6；   
+>若要r-x属性则4+1=7。   
+
+`chmod 700 /home/test #赋予用户读写执行的权限`  
