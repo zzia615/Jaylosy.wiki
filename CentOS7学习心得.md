@@ -52,6 +52,6 @@ cd /etc/sysconfig/network-scripts
 >r=4，w=2，x=1   
 >若要rwx属性则4+2+1=7；   
 >若要rw-属性则4+2=6；   
->若要r-x属性则4+1=7。   
+>若要r-x属性则4+1=5。   
 
 `chmod 700 /home/test #赋予用户读写执行的权限`  
