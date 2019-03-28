@@ -78,8 +78,8 @@
 
 5.启动服务
 
-`sudo systemctl enable kestrel-helloapp.service`
+`sudo systemctl enable helloworld.service`
 
-`sudo systemctl start kestrel-helloapp.service`
+`sudo systemctl start helloworld.service`
 
-`sudo systemctl status kestrel-helloapp.service`
+`sudo systemctl status helloworld.service`
