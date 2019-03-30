@@ -19,3 +19,7 @@
 `rpm -ivh MySQL-server-5.5.62-1.el7.x86_64.rpm`
 
 `rpm -ivh MySQL-client-5.5.62-1.el7.x86_64.rpm`
+
+查看安装结果
+
+`rpm -qa|grep -i mysql`
